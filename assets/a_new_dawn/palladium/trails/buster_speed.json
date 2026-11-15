@@ -1,0 +1,10 @@
+{
+  "spacing": 3,
+  "requires_movement": false,
+  "tick_delay": 2,
+  "renderer": {
+    "type": "palladium:after_image",
+    "opacity": 0.3,
+    "color": "#00DB00"
+  }
+}

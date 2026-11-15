@@ -1,0 +1,150 @@
+{
+  "name": "DoubleDriver HeatMetal",
+"icon": "minecraft:feather",
+"abilities": {
+    "henshin": {
+  "type": "palladium:action",
+  "action": [
+    {
+  "type": "palladium:run_command",
+  "command": 
+    "tag @s add W"
+    },
+    {
+      "type": "palladium:add_superpower",
+      "power": "a_new_dawn:metal"
+    },
+    {
+      "type": "palladium:add_superpower",
+      "power": "a_new_dawn:heat"
+    },
+    {
+      "type": "palladium:add_superpower",
+      "power": "a_new_dawn:w"
+    }
+  ],
+      "state": {
+        "enabling": {
+          "type": "palladium:key_bind",
+          "behaviour": "activation"
+        },
+        "unlocking": [ {
+          "type": "palladium:not",
+  "conditions": [
+    {
+  "type": "palladium:has_tag",
+  "tag": "W"
+}]}]
+
+
+      }
+    },
+  
+    "untransform": {
+  "type": "palladium:action",
+      "properties": {
+        "list_index": 4
+      },
+  "action":  {
+  "type": "palladium:run_command",
+  "command": 
+    "tag @s remove W"
+  
+},
+      "state": {
+        "enabling": {
+          "type": "palladium:key_bind",
+          "behaviour": "activation"
+        }
+,
+  "unlocking": [{
+  "type": "palladium:crouching"
+},
+{
+  "type": "palladium:has_tag",
+  "tag": "W"
+}
+]
+      }
+   
+},
+  "cinsert": {
+    "type": "palladium:dummy",
+    "properties": {
+      "title": "CycloneMetal",
+      "list_index": 0
+    },
+    "state": {
+      "enabling":  {
+    "type": "palladium:key_bind",
+    "key_bind": { "type": "palladium:mouse_click", "click_type": "right_click", "cancel_interaction": true },
+   "behaviour": "activation"
+  },
+        "unlocking": {
+          
+  "type": "palladium:item_in_slot",
+  "item": "a_new_dawn:cyclone_memory",
+  "slot": "offhand"
+
+        }
+}
+  },
+  "ccommand": {
+  "type": "palladium:action",
+  "action": {
+    "type": "palladium:run_command",
+    "command": [
+                "item replace entity @s weapon.offhand with a_new_dawn:heat_memory",
+                "curios replace belt 0 @s with a_new_dawn:doubledriver_cyclonemetal"
+             ]
+  },
+ "state": {
+        "enabling": {
+  "type": "palladium:ability_enabled",
+  "ability": "a_new_dawn:doubledriver_heatmetal#cinsert"
+
+
+        }
+      }
+  },
+  "jinsert": {
+    "type": "palladium:dummy",
+    "properties": {
+      "title": "HeatJoker",
+      "list_index": 0
+    },
+    "state": {
+      "enabling":  {
+    "type": "palladium:key_bind",
+    "key_bind": { "type": "palladium:mouse_click", "click_type": "right_click", "cancel_interaction": true },
+   "behaviour": "activation"
+  },
+        "unlocking": {
+          
+  "type": "palladium:item_in_slot",
+  "item": "a_new_dawn:joker_memory",
+  "slot": "offhand"
+
+        }
+}
+  },
+  "jcommand": {
+  "type": "palladium:action",
+  "action": {
+    "type": "palladium:run_command",
+    "command": [
+                "item replace entity @s weapon.offhand with a_new_dawn:metal_memory",
+                "curios replace belt 0 @s with a_new_dawn:doubledriver_heatjoker"
+             ]
+  },
+ "state": {
+        "enabling": {
+  "type": "palladium:ability_enabled",
+  "ability": "a_new_dawn:doubledriver_heatmetal#jinsert"
+
+
+        }
+      }
+  }
+}
+}

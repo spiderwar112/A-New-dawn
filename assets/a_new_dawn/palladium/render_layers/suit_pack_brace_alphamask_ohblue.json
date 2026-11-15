@@ -1,0 +1,29 @@
+{
+    "type": "palladium:compound",
+    "layers": [
+        {
+            "texture": {
+                "base": "a_new_dawn:textures/entity/bsentai/ohblue.png",
+                "transformers": {
+                    "type": "palladium:alpha_mask",
+                    "mask": "a_new_dawn:textures/entity/alpha_masks/suit/transformation_#TIMER.png"
+                },
+                "variables": {
+                    "TIMER": {
+                        "type": "palladium:ability_animation_timer_value",
+                        "ability": "a_new_dawn:suit_pack_brace#ohblue"
+                    }
+                }
+            }
+        }
+    ],
+    "priority": 5,
+    "hidden_model_parts": [
+        "head.hat",
+        "body.jacket",
+        "right_arm.right_sleeve",
+        "left_arm.left_sleeve",
+        "right_leg.right_pants",
+        "left_leg.left_pants"
+    ]
+}

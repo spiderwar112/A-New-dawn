@@ -1,0 +1,21 @@
+{
+    "grid_size": 50,
+    "auto_connect": true,
+    "nodes": {
+        "animation": {
+            "pos": [1.0, 1.0],
+            "title": "Henshin",
+            "icon": "a_new_dawn:typhoon_belt",
+            "description": "Transform into Kamen Rider Ichigou"
+        },
+        "transform": [1.0, 1.0],
+        "Typhoon_power": [-2.75, 1.75],
+        "typhoon_hide": [0.0, 4.0],
+        "nocrouch": [-0.25, 0.0],
+        "untransform": {
+            "icon": "argon:empty_dna_vial",
+            "pos": [-1.0, 1.0]
+        }
+    },
+    "connections": []
+}

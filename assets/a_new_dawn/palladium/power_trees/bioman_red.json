@@ -1,0 +1,8 @@
+{
+    "grid_size": 50,
+    "auto_connect": true,
+    "nodes": {
+        "Techno Brace": [0.0, 0.0]
+    },
+    "connections": []
+}

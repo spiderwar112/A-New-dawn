@@ -1,0 +1,103 @@
+{
+    "name": "DoubleDriver Joker",
+    "icon": "minecraft:feather",
+    "abilities": {
+        "insert": {
+            "type": "palladium:dummy",
+            "properties": {
+                "title": "CycloneJoker",
+                "list_index": 0
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "key_bind": {
+                        "type": "palladium:mouse_click",
+                        "click_type": "right_click",
+                        "cancel_interaction": true
+                    },
+                    "behaviour": "activation"
+                },
+                "unlocking": {
+                    "type": "palladium:item_in_slot",
+                    "item": "a_new_dawn:cyclone_memory",
+                    "slot": "offhand"
+                }
+            }
+        },
+        "command": {
+            "type": "palladium:action",
+            "action": {
+                "type": "palladium:run_command",
+                "command": [
+                    "item replace entity @s weapon.offhand with minecraft:air",
+                    "curios replace belt 0 @s with a_new_dawn:doubledriver_cyclonejoker"
+                ]
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_enabled",
+                    "ability": "a_new_dawn:doubledriver_joker#insert"
+                }
+            }
+        },
+        "henshin": {
+            "type": "palladium:action",
+            "action": {
+                "type": "palladium:run_command",
+                "command": [
+                    "palladium superpower add a_new_dawn:joker_full",
+                    "tag @s add W"
+                ]
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "behaviour": "activation"
+                },
+                "unlocking": [
+                    {
+                        "type": "palladium:crouching"
+                    },
+                    {
+                        "type": "palladium:not",
+                        "conditions": [
+                            {
+                                "type": "palladium:has_power",
+                                "powers": "a_new_dawn:joker_full"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        "untransform": {
+            "type": "palladium:action",
+            "properties": {
+                "list_index": 4
+            },
+            "action": {
+                "type": "palladium:run_command",
+                "command": [
+                    "palladium superpower remove a_new_dawn:joker_full",
+                    "tag @s remove W"
+                ]
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "behaviour": "activation"
+                },
+                "unlocking": [
+                    {
+                        "type": "palladium:crouching"
+                    },
+                    {
+                        "type": "palladium:has_power",
+                        "powers": "a_new_dawn:joker_full"
+                    }
+                ]
+            }
+        }
+    }
+}

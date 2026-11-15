@@ -1,0 +1,45 @@
+{
+  "name": "DoubleDriver Empty",
+"icon": "minecraft:feather",
+"abilities": {
+  "insert": {
+    "type": "palladium:dummy",
+    "properties": {
+      "title": "Joker",
+      "list_index": 0
+    },
+    "state": {
+      "enabling":  {
+    "type": "palladium:key_bind",
+    "key_bind": { "type": "palladium:mouse_click", "click_type": "right_click", "cancel_interaction": true },
+   "behaviour": "activation"
+  },
+        "unlocking": {
+          
+  "type": "palladium:item_in_slot",
+  "item": "a_new_dawn:joker_memory",
+  "slot": "offhand"
+
+        }
+}
+  },
+  "command": {
+  "type": "palladium:action",
+  "action": {
+    "type": "palladium:run_command",
+    "command": [
+                "item replace entity @s weapon.offhand with minecraft:air",
+                "curios replace belt 0 @s with a_new_dawn:doubledriver_joker"
+             ]
+  },
+ "state": {
+        "enabling": {
+  "type": "palladium:ability_enabled",
+  "ability": "a_new_dawn:doubledriver_empty#insert"
+
+
+        }
+      }
+  }
+  }
+}

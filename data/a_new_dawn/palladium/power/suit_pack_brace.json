@@ -1,0 +1,249 @@
+{
+    "name": "suit_pack_brace",
+    "icon": "minecraft:feather",
+    "abilities": {
+        "animation": {
+            "type": "palladium:dummy",
+            "properties": {
+                "animation_timer": 120,
+                "title": "Henshin"
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "key_bind": {
+                        "type": "palladium:ability_key"
+                    },
+                    "behaviour": "activation",
+                    "time": 120
+                },
+                "unlocking": [
+                    {
+                        "type": "palladium:ability_enabled",
+                        "ability": "a_new_dawn:suit_pack_brace#energy_brace"
+                    }
+                ]
+            }
+        },
+        "ohred": {
+            "type": "palladium:dummy",
+            "properties": {
+                "animation_timer": 19,
+                "hidden_in_gui": true
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_ticks",
+                    "ability": "a_new_dawn:suit_pack_brace#animation",
+                    "min": 90,
+                    "max": 110
+                },
+                "unlocking": {
+                    "type": "palladium:has_tag",
+                    "tag": "ohred"
+                }
+            }
+        },
+        "Oh red": {
+            "type": "palladium:action",
+            "first_tick_action": {
+                "type": "palladium:add_superpower",
+                "power": "a_new_dawn:oh_red"
+            },
+            "action": {
+                "type": "palladium:run_command",
+                "command": [
+                    "curios replace bracelet 0 @s with minecraft:air",
+                    "curios replace bracelet 1 @s with minecraft:air",
+                    "tag @s add ohred"
+                ]
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_ticks",
+                    "ability": "a_new_dawn:suit_pack_brace#ohred",
+                    "min": 18,
+                    "max": 19
+                }
+            }
+        },
+        "ohblue": {
+            "type": "palladium:dummy",
+            "properties": {
+                "animation_timer": 19,
+                "hidden_in_gui": true
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_ticks",
+                    "ability": "a_new_dawn:suit_pack_brace#animation",
+                    "min": 90,
+                    "max": 110
+                },
+                "unlocking": {
+                    "type": "palladium:has_tag",
+                    "tag": "ohblue"
+                }
+            }
+        },
+        "Oh blue": {
+            "type": "palladium:action",
+            "first_tick_action": {
+                "type": "palladium:add_superpower",
+                "power": "a_new_dawn:oh_blue"
+            },
+            "action": {
+                "type": "palladium:run_command",
+                "command": [
+                    "curios replace bracelet 0 @s with minecraft:air",
+                    "curios replace bracelet 1 @s with minecraft:air",
+                    "tag @s add ohblue"
+                ]
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_ticks",
+                    "ability": "a_new_dawn:suit_pack_brace#ohblue",
+                    "min": 18,
+                    "max": 19
+                }
+            }
+        },
+        "ohpink": {
+            "type": "palladium:dummy",
+            "properties": {
+                "animation_timer": 19,
+                "hidden_in_gui": true
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_ticks",
+                    "ability": "a_new_dawn:suit_pack_brace#animation",
+                    "min": 90,
+                    "max": 110
+                },
+                "unlocking": {
+                    "type": "palladium:has_tag",
+                    "tag": "ohpink"
+                }
+            }
+        },
+        "Oh pink": {
+            "type": "palladium:action",
+            "first_tick_action": {
+                "type": "palladium:add_superpower",
+                "power": "a_new_dawn:oh_pink"
+            },
+            "action": {
+                "type": "palladium:run_command",
+                "command": [
+                    "curios replace bracelet 0 @s with minecraft:air",
+                    "curios replace bracelet 1 @s with minecraft:air",
+                    "tag @s add ohpink"
+                ]
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_ticks",
+                    "ability": "a_new_dawn:suit_pack_brace#ohpink",
+                    "min": 18,
+                    "max": 19
+                }
+            }
+        },
+        "ohgreen": {
+            "type": "palladium:dummy",
+            "properties": {
+                "animation_timer": 19,
+                "hidden_in_gui": true
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_ticks",
+                    "ability": "a_new_dawn:suit_pack_brace#animation",
+                    "min": 90,
+                    "max": 110
+                },
+                "unlocking": {
+                    "type": "palladium:has_tag",
+                    "tag": "ohgreen"
+                }
+            }
+        },
+        "Oh green": {
+            "type": "palladium:action",
+            "first_tick_action": {
+                "type": "palladium:add_superpower",
+                "power": "a_new_dawn:oh_green"
+            },
+            "action": {
+                "type": "palladium:run_command",
+                "command": [
+                    "curios replace bracelet 0 @s with minecraft:air",
+                    "curios replace bracelet 1 @s with minecraft:air",
+                    "tag @s add ohgreen"
+                ]
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_ticks",
+                    "ability": "a_new_dawn:suit_pack_brace#ohgreen",
+                    "min": 18,
+                    "max": 19
+                }
+            }
+        },
+        "ohyellow": {
+            "type": "palladium:dummy",
+            "properties": {
+                "animation_timer": 19,
+                "hidden_in_gui": true
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_ticks",
+                    "ability": "a_new_dawn:suit_pack_brace#animation",
+                    "min": 90,
+                    "max": 110
+                },
+                "unlocking": {
+                    "type": "palladium:has_tag",
+                    "tag": "ohyellow"
+                }
+            }
+        },
+        "Oh yellow": {
+            "type": "palladium:action",
+            "first_tick_action": {
+                "type": "palladium:add_superpower",
+                "power": "a_new_dawn:oh_yellow"
+            },
+            "action": {
+                "type": "palladium:run_command",
+                "command": [
+                    "curios replace bracelet 0 @s with minecraft:air",
+                    "curios replace bracelet 1 @s with minecraft:air",
+                    "tag @s add ohyellow"
+                ]
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_ticks",
+                    "ability": "a_new_dawn:suit_pack_brace#ohyellow",
+                    "min": 18,
+                    "max": 19
+                }
+            }
+        },
+        "energy_brace": {
+            "type": "palladium:dummy",
+            "state": {
+                "enabling": {
+                    "type": "palladium:item_in_slot",
+                    "item": "a_new_dawn:energy_brace",
+                    "slot": "curios:bracelet"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "trails": {
+        "a_new_dawn:buster_speed": {
+            "type": "palladium:ability_enabled",
+            "ability": "speed"
+        }
+    }
+}

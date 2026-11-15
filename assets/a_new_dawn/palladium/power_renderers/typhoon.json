@@ -1,0 +1,11 @@
+{
+    "animation_controller": {
+        "special": "a_new_dawn:ichigou_henshin"
+    },
+    "render_layers": {
+        "a_new_dawn:ichigou_alphamask": {
+            "type": "palladium:ability_enabled",
+            "ability": "a_new_dawn:typhoon#transform"
+        }
+    }
+}

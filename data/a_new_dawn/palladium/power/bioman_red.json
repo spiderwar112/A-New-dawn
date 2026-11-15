@@ -1,0 +1,27 @@
+{
+    "name": "Techno Brace",
+    "icon": "minecraft:feather",
+    "abilities": {
+        "Techno Brace": {
+            "type": "palladium:action",
+            "first_tick_action": {
+                "type": "palladium:add_superpower",
+                "power": "a_new_dawn:red_1"
+            },
+            "action": {
+                "type": "palladium:run_command",
+                "command": "say Red 1!"
+            },
+            "last_tick_action": {
+                "type": "palladium:run_command",
+                "command": "curios replace bracelet 0 @s with minecraft:air"
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "behaviour": "activation"
+                }
+            }
+        }
+    }
+}

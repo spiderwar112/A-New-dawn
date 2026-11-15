@@ -1,0 +1,18 @@
+{
+    "type": "minecraft:item",
+    "properties": {
+        "components": {
+            "minecraft:rarity": "epic",
+            "minecraft:max_stack_size": 1,
+            "palladium:render_layers": {
+                "curios:belt": "a_new_dawn:doubledriver_cyclonejoker"
+            },
+            "palladium:powers": {
+                "curios:belt": "a_new_dawn:doubledriver_heatmetal"
+            }
+        },
+        "tab": {
+            "tab": "minecraft:combat"
+        }
+    }
+}

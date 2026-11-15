@@ -1,0 +1,8 @@
+{
+  "type": "palladium:render_layer",
+  "texture": "a_new_dawn:textures/entity/changers/techno_brace.png",
+  "model_layer": {
+    "wide": "minecraft:player",
+    "slim": "minecraft:player_slim"
+  }
+}

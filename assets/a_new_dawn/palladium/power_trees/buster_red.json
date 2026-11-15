@@ -1,0 +1,28 @@
+{
+    "grid_size": 50,
+    "auto_connect": true,
+    "nodes": {
+        "armor": {
+            "icon": "a_new_dawn:morphin_brace",
+            "pos": [0.0, 0.0]
+        },
+        "speed": {
+            "icon": "minecraft:leather_boots",
+            "pos": [1.75, 0.0],
+            "description": "Allows you to run as fast as a cheetah"
+        },
+        "restrict": [-0.5, 0.0],
+        "Mobilates": [-3.0, 1.0],
+        "Morphin Brace": [0.0, 0.0]
+    },
+    "connections": [
+        {
+            "from": "armor",
+            "to": "speed"
+        },
+        {
+            "from": "speed",
+            "to": "armor"
+        }
+    ]
+}

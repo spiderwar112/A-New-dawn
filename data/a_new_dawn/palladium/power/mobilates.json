@@ -1,0 +1,333 @@
+{
+  "name": "Mobilates",
+  "icon": "minecraft:feather",
+  "abilities": {
+      "Gokai Red":  {
+  "type": "palladium:action",
+  "first_tick_action": {
+    "type": "palladium:run_command",
+    "command": "palladium superpower remove all"
+},
+  "action": {
+    "type": "palladium:run_command",
+    "command": "say Gokai Change!"
+  },
+  "last_tick_action": {
+  "type": "palladium:add_superpower",
+  "power": "a_new_dawn:gokai_red"
+  
+},
+      "state": {
+        "enabling": {
+          "type": "palladium:key_bind",
+          "behaviour": "activation"
+          
+
+        },
+        "unlocking": {
+          
+  "type": "palladium:item_in_slot",
+  "item": "a_new_dawn:ranger_key_open_gokai_red",
+  "slot": "offhand"
+
+        }
+      }
+  },
+  
+      "OhRed":  {
+  "type": "palladium:action",
+  "first_tick_action": {
+    "type": "palladium:run_command",
+    "command": "palladium superpower remove all"
+},
+  "action": {
+    "type": "palladium:run_command",
+    "command": ["say Gokai Change!",
+    "tag @s add gokaiger"]
+  },
+  "last_tick_action": {
+  "type": "palladium:add_superpower",
+  "power": "a_new_dawn:oh_red"
+  
+},
+      "state": {
+        "enabling": {
+          "type": "palladium:key_bind",
+          "behaviour": "activation"
+          
+
+        },
+        "unlocking": {
+          
+  "type": "palladium:item_in_slot",
+  "item": "a_new_dawn:ranger_key_open_ohred",
+  "slot": "offhand"
+
+        }
+      }
+  },
+  
+      "GoRed":  {
+  "type": "palladium:action",
+  "first_tick_action": {
+    "type": "palladium:run_command",
+    "command": "palladium superpower remove all"
+},
+  "action": {
+    "type": "palladium:run_command",
+    "command": ["say Gokai Change!",
+    "tag @s add gokaiger"]
+  },
+  "last_tick_action": {
+  "type": "palladium:add_superpower",
+  "power": "a_new_dawn:gored"
+  
+},
+      "state": {
+        "enabling": {
+          "type": "palladium:key_bind",
+          "behaviour": "activation"
+          
+
+        },
+        "unlocking": {
+          
+  "type": "palladium:item_in_slot",
+  "item": "a_new_dawn:ranger_key_open_gored",
+  "slot": "offhand"
+
+        }
+      }
+  },
+  
+      "Buster Red":  {
+  "type": "palladium:action",
+  "first_tick_action": {
+    "type": "palladium:run_command",
+    "command": "palladium superpower remove all"
+},
+  "action": {
+    "type": "palladium:run_command",
+    "command": ["say Gokai Change!",
+    "tag @s add gokaiger"]
+  },
+  "last_tick_action": {
+  "type": "palladium:add_superpower",
+  "power": "a_new_dawn:buster_red"
+  
+},
+      "state": {
+        "enabling": {
+          "type": "palladium:key_bind",
+          "behaviour": "activation"
+          
+
+        },
+        "unlocking": {
+          
+  "type": "palladium:item_in_slot",
+  "item": "a_new_dawn:ranger_key_open_buster_red",
+  "slot": "offhand"
+
+        }
+      }
+  },
+  
+      "TimeRed":  {
+  "type": "palladium:action",
+  "first_tick_action": {
+    "type": "palladium:run_command",
+    "command": "palladium superpower remove all"
+},
+  "action": {
+    "type": "palladium:run_command",
+    "command": ["say Gokai Change!",
+    "tag @s add gokaiger"]
+  },
+  "last_tick_action": {
+  "type": "palladium:add_superpower",
+  "power": "a_new_dawn:time_red"
+  
+},
+      "state": {
+        "enabling": {
+          "type": "palladium:key_bind",
+          "behaviour": "activation"
+          
+
+        },
+        "unlocking": {
+          
+  "type": "palladium:item_in_slot",
+  "item": "a_new_dawn:ranger_key_open_timered",
+  "slot": "offhand"
+
+        }
+      }
+  },
+  
+      "Red 1":  {
+  "type": "palladium:action",
+  "first_tick_action": {
+    "type": "palladium:run_command",
+    "command": "palladium superpower remove all"
+},
+  "action": {
+    "type": "palladium:run_command",
+    "command": ["say Gokai Change!",
+    "tag @s add gokaiger"]
+  },
+  "last_tick_action": {
+  "type": "palladium:add_superpower",
+  "power": "a_new_dawn:red_1"
+  
+},
+      "state": {
+        "enabling": {
+          "type": "palladium:key_bind",
+          "behaviour": "activation"
+          
+
+        },
+        "unlocking": {
+          
+  "type": "palladium:item_in_slot",
+  "item": "a_new_dawn:ranger_key_open_red_1",
+  "slot": "offhand"
+
+        }
+      }
+  },
+   "DekaRed":  {
+  "type": "palladium:action",
+  "first_tick_action": {
+    "type": "palladium:run_command",
+    "command": "palladium superpower remove all"
+},
+  "action": {
+    "type": "palladium:run_command",
+    "command": ["say Gokai Change!",
+    "tag @s add gokaiger"]
+  },
+  "last_tick_action": {
+  "type": "palladium:add_superpower",
+  "power": "a_new_dawn:deka_red"
+  
+},
+      "state": {
+        "enabling": {
+          "type": "palladium:key_bind",
+          "behaviour": "activation"
+          
+
+        },
+        "unlocking": {
+          
+  "type": "palladium:item_in_slot",
+  "item": "a_new_dawn:ranger_key_open_dekared",
+  "slot": "offhand"
+
+        }
+      }
+  },
+   "DragonRanger":  {
+  "type": "palladium:action",
+  "first_tick_action": {
+    "type": "palladium:run_command",
+    "command": "palladium superpower remove all"
+},
+  "action": {
+    "type": "palladium:run_command",
+    "command": ["say Gokai Change!",
+    "tag @s add gokaiger"]
+  },
+  "last_tick_action": {
+  "type": "palladium:add_superpower",
+  "power": "a_new_dawn:dragonranger"
+  
+},
+      "state": {
+        "enabling": {
+          "type": "palladium:key_bind",
+          "behaviour": "activation"
+          
+
+        },
+        "unlocking": {
+          
+  "type": "palladium:item_in_slot",
+  "item": "a_new_dawn:ranger_key_open_dragonranger",
+  "slot": "offhand"
+
+        }
+      }
+  },
+   "MegaSilver":  {
+  "type": "palladium:action",
+  "first_tick_action": {
+    "type": "palladium:run_command",
+    "command": "palladium superpower remove all"
+},
+  "action": {
+    "type": "palladium:run_command",
+    "command": ["say Gokai Change!",
+    "tag @s add gokaiger"]
+  },
+  "last_tick_action": {
+  "type": "palladium:add_superpower",
+  "power": "a_new_dawn:megasilver"
+  
+},
+      "state": {
+        "enabling": {
+          "type": "palladium:key_bind",
+          "behaviour": "activation"
+          
+
+        },
+        "unlocking": {
+          
+  "type": "palladium:item_in_slot",
+  "item": "a_new_dawn:ranger_key_open_megasilver",
+  "slot": "offhand"
+
+        }
+      }
+  },
+   "NinjaBlue":  {
+  "type": "palladium:action",
+  "first_tick_action": {
+    "type": "palladium:run_command",
+    "command": "palladium superpower remove all"
+},
+  "action": {
+    "type": "palladium:run_command",
+    "command": ["say Gokai Change!",
+    "tag @s add gokaiger"]
+  },
+  "last_tick_action": {
+  "type": "palladium:add_superpower",
+  "power": "a_new_dawn:ninjablue"
+  
+},
+"state": {
+        "enabling": {
+          "type": "palladium:key_bind",
+          "behaviour": "activation"
+          
+
+        },
+        "unlocking": {
+          
+  "type": "palladium:item_in_slot",
+  "item": "a_new_dawn:ranger_key_open_ninjablue",
+  "slot": "offhand"
+
+        }
+      }
+  }
+
+
+  
+  }
+}

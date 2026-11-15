@@ -1,0 +1,69 @@
+{
+  "name": "Joker Full",
+  "icon": "minecraft:feather",
+  "abilities": {
+    "armor": {
+      "type": "palladium:skin_change",
+      "texture": "a_new_dawn:textures/entity/krdouble/joker_full.png",
+      "model_type": "wide",
+      "properties": {
+        "title": "Joker",
+        "list_index": 4
+      },
+    "state":{
+      "unlocking": {
+          "type": "palladium:conditional",
+          "conditions": {
+            "type": "palladium:has_tag",
+            "tag": "W"
+          }
+        }
+    }
+    },
+    "restrict": {
+      "type": "palladium:restrict_slots",
+      "slots": [
+        "chest",
+        "head",
+        "legs",
+        "feet",
+        "curios:bracelet"
+      ],
+    "state":{
+      "unlocking": {
+          "type": "palladium:conditional",
+          "conditions": {
+            "type": "palladium:ability_enabled",
+            "ability": "a_new_dawn:joker_full#armor"
+          }
+        }
+    }
+  },
+  "nobelt": {
+  "type": "palladium:action",
+      "properties": {
+        "list_index": 4
+      },
+  "action":  {
+  "type": "palladium:run_command",
+  "command": [
+    "palladium superpower remove a_new_dawn:joker_full",
+    "tag @s remove W"
+  ]
+},
+      "state": {
+  "unlocking": { "type": "palladium:not",
+  "conditions": [{
+    "type": "palladium:item_in_slot",
+  "item": "a_new_dawn:doubledriver_joker",
+  "slot": "curios:belt"
+  },
+  {
+  "type": "palladium:has_tag",
+  "tag": "W"
+}]
+}
+}
+}
+  }
+}

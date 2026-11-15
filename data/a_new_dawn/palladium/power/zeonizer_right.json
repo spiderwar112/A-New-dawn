@@ -1,0 +1,16 @@
+{
+    "name": "zeonizer right",
+    "icon": "minecraft:feather",
+    "abilities": {
+        "zeonizer_right": {
+            "type": "palladium:dummy",
+            "state": {
+                "enabling": {
+                    "type": "palladium:item_in_slot",
+                    "item": "a_new_dawn:energy_brace",
+                    "slot": "curios:bracelet"
+                }
+            }
+        }
+    }
+}

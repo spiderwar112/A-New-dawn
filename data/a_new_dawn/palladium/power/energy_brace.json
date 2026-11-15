@@ -1,0 +1,16 @@
+{
+    "name": "energy brace",
+    "icon": "minecraft:feather",
+    "abilities": {
+        "energy_brace": {
+            "type": "palladium:dummy",
+            "state": {
+                "enabling": {
+                    "type": "palladium:item_in_slot",
+                    "item": "a_new_dawn:suit_pack_brace",
+                    "slot": "curios:bracelet"
+                }
+            }
+        }
+    }
+}

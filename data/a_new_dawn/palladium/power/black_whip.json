@@ -1,0 +1,22 @@
+{
+    "name": "Black Whip",
+    "persistent_data": false,
+    "icon": "minecraft:lead",
+    "gui_display_type": "tree",
+    "abilities": {
+        "info_ability": {
+            "type": "palladium:dummy",
+            "properties": {
+                "description": "This is an example set up power, ready for you to add stuff!",
+                "hidden_in_gui": false,
+                "hidden_in_bar": true,
+                "title": "Black Whip",
+                "icon": "minecraft:lead"
+            }
+        },
+        "black whip": {
+            "type": "argon:appendages",
+            "profile": "example:octopus_arms"
+        }
+    }
+}

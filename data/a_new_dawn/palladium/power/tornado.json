@@ -1,0 +1,57 @@
+{
+    "name": "Tornado",
+    "icon": "minecraft:feather",
+    "abilities": {
+        "Skyrider": {
+            "type": "palladium:action",
+            "first_tick_action": {
+                "type": "palladium:add_superpower",
+                "power": "a_new_dawn:skyrider"
+            },
+            "action": {
+                "type": "palladium:run_command",
+                "command": "say Henshin!"
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "behaviour": "activation"
+                },
+                "unlocking": {
+                    "type": "palladium:not",
+                    "conditions": [
+                        {
+                            "type": "palladium:has_power",
+                            "powers": "a_new_dawn:skyrider"
+                        }
+                    ]
+                }
+            }
+        },
+        "untransform": {
+            "type": "palladium:action",
+            "properties": {
+                "list_index": 4
+            },
+            "action": {
+                "type": "palladium:run_command",
+                "command": "palladium superpower remove a_new_dawn:skyrider"
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "behaviour": "activation"
+                },
+                "unlocking": [
+                    {
+                        "type": "palladium:crouching"
+                    },
+                    {
+                        "type": "palladium:has_power",
+                        "powers": "a_new_dawn:skyrider"
+                    }
+                ]
+            }
+        }
+    }
+}

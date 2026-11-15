@@ -1,0 +1,8 @@
+{
+    "render_layers":{
+        "a_new_dawn:heat_overlay":{
+            "type": "palladium:ability_enabled",
+            "ability": "a_new_dawn:heat#heat"
+        }
+    }
+}

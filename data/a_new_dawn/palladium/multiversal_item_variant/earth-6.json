@@ -1,0 +1,13 @@
+{
+    "universe": "a_new_dawn:earth-6",
+    "categories": {
+        "a_new_dawn:suit_pack_brace": {
+            "components" : {
+                "palladium:powers" :{
+                    "curios:bracelet": "a_new_dawn:suit_pack_brace"
+                }
+            }
+        },
+        "a_new_dawn:energy_brace": {}
+    }
+}

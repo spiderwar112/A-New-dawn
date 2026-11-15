@@ -1,0 +1,60 @@
+{
+  "name": "Skyrider",
+  "icon": "minecraft:feather",
+  "abilities": {
+    "armor": {
+      "type": "palladium:skin_change",
+      "texture": "a_new_dawn:textures/entity/kr/skyrider.png",
+      "model_type": "wide"
+    },
+    "restrict": {
+      "type": "palladium:restrict_slots",
+      "slots": [
+        "chest",
+        "head",
+        "legs",
+        "feet"
+      ],
+    "state":{
+      "unlocking": {
+          "type": "palladium:conditional",
+          "conditions": {
+            "type": "palladium:ability_enabled",
+            "ability": "a_new_dawn:skyrider#armor"
+          }
+        }
+    }
+  },
+  "nobelt": {
+  "type": "palladium:action",
+      "properties": {
+        "list_index": 4
+      },
+  "action":  {
+  "type": "palladium:run_command",
+  "command": 
+    "palladium superpower remove a_new_dawn:skyrider"
+},
+      "state": {
+  "unlocking":{ "type": "palladium:not",
+  "conditions": [{
+    "type": "palladium:item_in_slot",
+  "item": ["a_new_dawn:tornado_belt"],
+  "slot": "curios:belt"
+  }]
+}
+}
+},
+
+    "flight": {
+      "type": "palladium:flight",
+      "flight_type": "palladium:propelled",
+      "speed_multiplier": 2,
+      "properties": {
+        "title": "Flight",
+        "list_index": 0
+      
+      }
+    }
+  }
+}

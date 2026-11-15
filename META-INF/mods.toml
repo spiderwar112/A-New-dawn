@@ -1,0 +1,21 @@
+modLoader = 'lowcodefml'
+showAsResourcePack = false
+loaderVersion="[47,)"
+license="All rights reserved"
+
+[[mods]]
+modId="a_new_dawn"
+displayName="A new dawn"
+version="1"
+logoFile = "logo.png"
+logoBlur = false
+description='''
+A new dawn of superheroes
+'''
+
+[[dependencies.a_new_dawn]]
+modId = "palladium"
+mandatory = true
+versionRange = ""
+ordering = "NONE"
+side = "BOTH"

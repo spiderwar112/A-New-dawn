@@ -1,0 +1,21 @@
+{
+    "type": "palladium:compound",
+    "layers": [
+        {
+            "texture": {
+                "base": "a_new_dawn:textures/entity/transition.png",
+                "transformers": {
+                    "type": "palladium:alpha_mask",
+                    "mask": "a_new_dawn:textures/entity/alpha_masks/suit/transformation_#TIMER.png"
+                },
+                "variables": {
+                    "TIMER": {
+                        "type": "palladium:ability_animation_timer_value",
+                        "ability": "a_new_dawn:mobirates_test#transition"
+                    }
+                }
+            },
+            "priority": 6
+        }
+    ]
+}

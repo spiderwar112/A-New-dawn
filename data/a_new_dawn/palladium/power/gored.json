@@ -1,0 +1,100 @@
+{
+  "name": "GoRed",
+  "icon": "minecraft:feather",
+  "abilities": {
+    "armor": {
+      "type": "palladium:skin_change",
+      "texture": "a_new_dawn:textures/entity/rsentai/gored.png",
+      "model_type": "wide",
+      "properties": {
+        "title": "GoRed",
+        "list_index": 4
+      }
+    },
+    "restrict": {
+      "type": "palladium:restrict_slots",
+      "slots": [
+        "chest",
+        "head",
+        "legs",
+        "feet",
+        "curios:belt"
+      ],
+    "state":{
+      "unlocking": {
+          "type": "palladium:conditional",
+          "conditions": {
+            "type": "palladium:ability_enabled",
+            "ability": "a_new_dawn:gored#armor"
+          }
+        }
+    }
+  },
+  "GoGo Brace": {
+  "type": "palladium:action",
+  "first_tick_action":{
+    "type": "palladium:run_command",
+    "command": "curios replace bracelet 0 @s with a_new_dawn:gogo_brace"
+  },
+  "action": {
+  "type": "palladium:remove_superpower",
+  "powers": ["a_new_dawn:gored"]
+  },
+  "last_tick_action": {
+    "type": "palladium:run_command",
+    "command": "curios replace bracelet 0 @s with a_new_dawn:gogo_brace"
+  },
+      "state": {
+        "enabling": {
+          "type": "palladium:key_bind",
+          "behaviour": "activation"
+        },
+  "unlocking": [{
+  "type": "palladium:crouching"
+},
+{
+  "type": "palladium:not",
+  "conditions": [
+{
+  "type": "palladium:has_tag",
+  "tag": "gokaiger"
+}]}]
+
+
+
+      }
+    },
+  "Mobilates": {
+  "type": "palladium:action",
+  "first_tick_action":{
+    "type": "palladium:run_command",
+    "command": ["curios replace bracelet 0 @s with minecraft:air",
+    "tag @s remove gokaiger"]
+  },
+  "action": {
+  "type": "palladium:remove_superpower",
+  "powers": ["a_new_dawn:gored"]
+  },
+  "last_tick_action": {
+    "type": "palladium:run_command",
+    "command": "curios replace bracelet 0 @s with minecraft:air"
+  },
+      "state": {
+        "enabling": {
+          "type": "palladium:key_bind",
+          "behaviour": "activation"
+        },
+  "unlocking": [{
+  "type": "palladium:crouching"
+},
+{
+  "type": "palladium:has_tag",
+  "tag": "gokaiger"
+}]
+
+
+
+      }
+    }
+  }
+}

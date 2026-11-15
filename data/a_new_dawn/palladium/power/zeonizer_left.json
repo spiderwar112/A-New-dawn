@@ -1,0 +1,47 @@
+{
+    "name": "Zeonizer Left",
+    "icon": "minecraft:feather",
+    "abilities": {
+        "energy_brace": {
+            "type": "palladium:dummy",
+            "state": {
+                "enabling": {
+                    "type": "palladium:item_in_slot",
+                    "item": "a_new_dawn:suit_pack_brace",
+                    "slot": "curios:bracelet"
+                }
+            }
+        },
+        "Zeo Red": {
+            "type": "palladium:action",
+            "first_tick_action": {
+                "type": "palladium:add_superpower",
+                "power": "a_new_dawn:zeo_red"
+            },
+            "action": {
+                "type": "palladium:run_command",
+                "command": [
+                    "curios replace bracelet 0 @s with minecraft:air",
+                    "curios replace bracelet 1 @s with minecraft:air",
+                    "tag @s add zeo_red"
+                ]
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "behaviour": "activation"
+                },
+                "unlocking": [
+                    {
+                        "type": "palladium:has_tag",
+                        "tag": "red"
+                    },
+                    {
+                        "type": "palladium:ability_enabled",
+                        "ability": "a_new_dawn:zeonizer_left#energy_brace"
+                    }
+                ]
+            }
+        }
+    }
+}

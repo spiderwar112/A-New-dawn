@@ -1,0 +1,90 @@
+{
+    "name": "Time Red",
+    "icon": "minecraft:feather",
+    "abilities": {
+        "armor": {
+            "type": "palladium:dummy",
+            "properties": {
+                "title": "Time Red"
+            },
+            "state": {
+                "unlocking": {
+                    "type": "palladium:has_tag",
+                    "tag": "gokaiger"
+                }
+            }
+        },
+        "Chrono Changer": {
+            "type": "palladium:action",
+            "first_tick_action": {
+                "type": "palladium:run_command",
+                "command": "curios replace bracelet 0 @s with a_new_dawn:chrono_changer"
+            },
+            "action": {
+                "type": "palladium:remove_superpower",
+                "powers": [
+                    "a_new_dawn:time_red"
+                ]
+            },
+            "last_tick_action": {
+                "type": "palladium:run_command",
+                "command": "curios replace bracelet 0 @s with a_new_dawn:chrono_changer"
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "behaviour": "activation"
+                },
+                "unlocking": [
+                    {
+                        "type": "palladium:crouching"
+                    },
+                    {
+                        "type": "palladium:not",
+                        "conditions": [
+                            {
+                                "type": "palladium:has_tag",
+                                "tag": "gokaiger"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        "Mobilates": {
+            "type": "palladium:action",
+            "first_tick_action": {
+                "type": "palladium:run_command",
+                "command": [
+                    "curios replace bracelet 0 @s with minecraft:air",
+                    "tag @s remove gokaiger"
+                ]
+            },
+            "action": {
+                "type": "palladium:remove_superpower",
+                "powers": [
+                    "a_new_dawn:time_red"
+                ]
+            },
+            "last_tick_action": {
+                "type": "palladium:run_command",
+                "command": "curios replace bracelet 0 @s with minecraft:air"
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "behaviour": "activation"
+                },
+                "unlocking": [
+                    {
+                        "type": "palladium:crouching"
+                    },
+                    {
+                        "type": "palladium:has_tag",
+                        "tag": "gokaiger"
+                    }
+                ]
+            }
+        }
+    }
+}

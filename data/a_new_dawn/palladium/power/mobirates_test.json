@@ -1,0 +1,131 @@
+{
+    "name": "Mobirates",
+    "icon": "minecraft:feather",
+    "abilities": {
+        "ohred": {
+            "type": "palladium:dummy",
+            "properties": {
+                "animation_timer": 19,
+                "hidden_in_gui": true
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "key_bind": {
+                        "type": "palladium:ability_key"
+                    },
+                    "behaviour": "activation",
+                    "time": 19
+                }
+            }
+        },
+        "OhRed_power": {
+            "type": "palladium:action",
+            "action": {
+                "type": "palladium:set_superpower",
+                "power": "a_new_dawn:oh_red"
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_ticks",
+                    "ability": "a_new_dawn:mobirates_test#ohred",
+                    "min": 17,
+                    "max": 17
+                }
+            }
+        },
+        "time_red": {
+            "type": "palladium:dummy",
+            "properties": {
+                "animation_timer": 19
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "key_bind": {
+                        "type": "palladium:ability_key"
+                    },
+                    "behaviour": "activation",
+                    "time": 19
+                }
+            }
+        },
+        "timered": {
+            "type": "palladium:action",
+            "action": {
+                "type": "palladium:set_superpower",
+                "power": "a_new_dawn:time_red"
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_ticks",
+                    "ability": "a_new_dawn:mobirates_test#time_red",
+                    "min": 17,
+                    "max": 17
+                }
+            }
+        },
+        "red_1": {
+            "type": "palladium:dummy",
+            "properties": {
+                "animation_timer": 19
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "key_bind": {
+                        "type": "palladium:ability_key"
+                    },
+                    "behaviour": "activation",
+                    "time": 19
+                }
+            }
+        },
+        "red1": {
+            "type": "palladium:action",
+            "action": {
+                "type": "palladium:set_superpower",
+                "power": "a_new_dawn:red_1"
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_ticks",
+                    "ability": "a_new_dawn:mobirates_test#red_1",
+                    "min": 17,
+                    "max": 17
+                }
+            }
+        },
+        "ninjablue": {
+            "type": "palladium:dummy",
+            "properties": {
+                "animation_timer": 19
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "key_bind": {
+                        "type": "palladium:ability_key"
+                    },
+                    "behaviour": "activation",
+                    "time": 19
+                }
+            }
+        },
+        "ninja_blue": {
+            "type": "palladium:action",
+            "action": {
+                "type": "palladium:set_superpower",
+                "power": "a_new_dawn:ninjablue"
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_ticks",
+                    "ability": "a_new_dawn:mobirates_test#ninjablue",
+                    "min": 17,
+                    "max": 17
+                }
+            }
+        }
+    }
+}

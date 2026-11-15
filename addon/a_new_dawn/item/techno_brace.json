@@ -1,0 +1,18 @@
+{
+    "type": "minecraft:item",
+    "properties": {
+        "components": {
+            "minecraft:rarity": "epic",
+            "minecraft:max_stack_size": 1,
+            "palladium:render_layers": {
+                "curios:bracelet": "a_new_dawn:techno_brace"
+            },
+            "palladium:powers": {
+                "curios:bracelet": "a_new_dawn:bioman_red"
+            }
+        },
+        "tab": {
+            "tab": "minecraft:combat"
+        }
+    }
+}

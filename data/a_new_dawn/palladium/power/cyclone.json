@@ -1,0 +1,95 @@
+{
+    "name": "Cyclone",
+    "parent": "a_new_dawn:w",
+    "icon": "minecraft:feather",
+    "abilities": {
+        "cyclone": {
+            "type": "palladium:dummy",
+            "properties": {
+                "title": "Cyclone",
+                "list_index": 4
+            },
+            "state": {
+                "unlocking": {
+                    "type": "palladium:conditional",
+                    "conditions": {
+                        "type": "palladium:has_tag",
+                        "tag": "W"
+                    }
+                }
+            }
+        },
+        "restrict": {
+            "type": "palladium:restrict_slots",
+            "slots": [
+                "chest",
+                "head",
+                "legs",
+                "feet",
+                "curios:bracelet"
+            ]
+        },
+        "nobelt": {
+            "type": "palladium:action",
+            "properties": {
+                "list_index": 4
+            },
+            "action": {
+                "type": "palladium:run_command",
+                "command": [
+                    "palladium superpower remove a_new_dawn:cyclone",
+                    "tag @s remove W"
+                ]
+            },
+            "state": {
+                "unlocking": {
+                    "type": "palladium:not",
+                    "conditions": [
+                        {
+                            "type": "palladium:item_in_slot",
+                            "item": [
+                                "a_new_dawn:doubledriver_cyclonejoker",
+                                "a_new_dawn:doubledriver_cyclonemetal"
+                            ],
+                            "slot": "curios:belt"
+                        }
+                    ]
+                }
+            }
+        },
+        "hide": {
+            "type": "palladium:hide_model_part",
+            "hidden_model_parts": [
+                "head.hat",
+                "body.jacket",
+                "right_arm.right_sleeve",
+                "left_arm.left_sleeve",
+                "right_leg.right_pants",
+                "left_leg.left_pants"
+            ],
+            "affects_first_person": true
+        },
+        "m": {
+            "type": "palladium:action",
+            "action": {
+                "type": "palladium:remove_superpower",
+                "powers": [
+                    "a_new_dawn:cyclone"
+                ]
+            },
+            "state": {
+                "unlocking": [
+                    {
+                        "type": "palladium:not",
+                        "conditions": [
+                            {
+                                "type": "palladium:has_tag",
+                                "tag": "W"
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    }
+}

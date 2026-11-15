@@ -1,0 +1,52 @@
+{
+  "name": "Ichigou",
+  "icon": "minecraft:feather",
+  "abilities": {
+  "suit_up": {
+      "type": "palladium:skin_change",
+      "texture": "a_new_dawn:textures/entity/kr/ichigou.png",
+      "model_type": "wide",
+      "properties": {
+        "title": "Ichigou",
+        "list_index": 4
+      }
+    },
+    "restrict": {
+      "type": "palladium:restrict_slots",
+      "slots": [
+        "chest",
+        "head",
+        "legs",
+        "feet"
+      ],
+    "state":{
+      "unlocking": {
+          "type": "palladium:conditional",
+          "conditions": {
+            "type": "palladium:ability_enabled",
+            "ability": "a_new_dawn:ichigou#suit_up"
+          }
+        }
+    }
+  },
+  "nobelt": {
+  "type": "palladium:action",
+      "properties": {
+        "list_index": 4
+      },
+  "action":  {
+  "type": "palladium:run_command",
+  "command": 
+    "palladium superpower remove a_new_dawn:ichigou"
+},
+      "state": {
+  "unlocking":{ "type": "palladium:not",
+  "conditions": [{
+    "type": "palladium:item_in_slot",
+  "item": ["a_new_dawn:typhoon_belt"],
+  "slot": "curios:belt"
+  }]
+}
+}
+}
+}}

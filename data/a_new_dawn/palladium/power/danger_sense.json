@@ -1,0 +1,36 @@
+{
+    "name": "Danger Sense",
+    "persistent_data": false,
+    "icon": "minecraft:arrow",
+    "gui_display_type": "tree",
+    "abilities": {
+        "info_ability": {
+            "type": "palladium:dummy",
+            "properties": {
+                "description": "This is an example set up power, ready for you to add stuff!",
+                "hidden_in_gui": false,
+                "hidden_in_bar": true,
+                "title": "Danger Sense",
+                "icon": "minecraft:arrow"
+            }
+        },
+        "Danger Sense": {
+            "type": "argon:danger_sense",
+            "show_visual": true,
+            "hostile_range": 2,
+            "attacker_memory_time": 60,
+            "glow_color": "#FFFF00",
+            "glow_thickness": 50
+        },
+        "Dodge": {
+            "type": "argon:dodge",
+            "velocity_modifier": 1.5,
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_enabled",
+                    "ability": "a_new_dawn:danger_sense#Danger Sense"
+                }
+            }
+        }
+    }
+}

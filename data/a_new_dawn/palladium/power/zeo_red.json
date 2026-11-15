@@ -1,0 +1,116 @@
+{
+    "name": "Zeo Red",
+    "icon": "minecraft:feather",
+    "abilities": {
+        "armor": {
+            "type": "palladium:skin_change",
+            "texture": "a_new_dawn:textures/entity/rsentai/ohred.png",
+            "model_type": "wide",
+            "properties": {
+                "title": "Zeo Red",
+                "list_index": 4
+            },
+            "state": {
+                "unlocking": {
+                    "type": "palladium:or",
+                    "conditions": [
+                        {
+                            "type": "palladium:has_tag",
+                            "tag": "zeo_red"
+                        },
+                        {
+                            "type": "palladium:has_tag",
+                            "tag": "gokaiger"
+                        }
+                    ]
+                }
+            }
+        },
+        "restrict": {
+            "type": "palladium:restrict_slots",
+            "slots": [
+                "chest",
+                "head",
+                "legs",
+                "feet",
+                "curios:belt"
+            ],
+            "state": {
+                "unlocking": {
+                    "type": "palladium:conditional",
+                    "conditions": {
+                        "type": "palladium:ability_enabled",
+                        "ability": "a_new_dawn:zeo_red#armor"
+                    }
+                }
+            }
+        },
+        "Zeonizers": {
+            "type": "palladium:action",
+            "first_tick_action": {
+                "type": "palladium:run_command",
+                "command": "curios replace bracelet 1 @s with a_new_dawn:energy_brace[palladium:multiversal_variant=\"a_new_dawn:earth-9\",palladium:powers={\"curios:bracelet\":\"a_new_dawn:zeonizer_right\"}]"
+            },
+            "action": {
+                "type": "palladium:remove_superpower",
+                "powers": [
+                    "a_new_dawn:zeo_red"
+                ]
+            },
+            "last_tick_action": {
+                "type": "palladium:run_command",
+                "command": "curios replace bracelet 0 @s with a_new_dawn:suit_pack_brace[palladium:multiversal_variant=\"a_new_dawn:earth-9\",palladium:powers={\"curios:bracelet\":\"a_new_dawn:zeonizer_left\"}]"
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "behaviour": "activation"
+                },
+                "unlocking": [
+                    {
+                        "type": "palladium:crouching"
+                    },
+                    {
+                        "type": "palladium:has_tag",
+                        "tag": "zeo_red"
+                    }
+                ]
+            }
+        },
+        "Mobilates": {
+            "type": "palladium:action",
+            "first_tick_action": {
+                "type": "palladium:run_command",
+                "command": [
+                    "curios replace bracelet 0 @s with minecraft:air",
+                    "tag @s remove gokaiger"
+                ]
+            },
+            "action": {
+                "type": "palladium:remove_superpower",
+                "powers": [
+                    "a_new_dawn:oh_red"
+                ]
+            },
+            "last_tick_action": {
+                "type": "palladium:run_command",
+                "command": "curios replace bracelet 0 @s with minecraft:air"
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "behaviour": "activation"
+                },
+                "unlocking": [
+                    {
+                        "type": "palladium:crouching"
+                    },
+                    {
+                        "type": "palladium:has_tag",
+                        "tag": "gokaiger"
+                    }
+                ]
+            }
+        }
+    }
+}

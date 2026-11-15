@@ -1,0 +1,32 @@
+{
+    "animation_controller": {
+        "special": "a_new_dawn:ohranger_henshin"
+    },
+    "render_layers": {
+        "a_new_dawn:suit_pack_brace": {
+            "type": "palladium:ability_enabled",
+            "ability": "a_new_dawn:suit_pack_brace#animation"
+        },
+        "a_new_dawn:suit_pack_brace_alphamask_ohred": {
+            "type": "palladium:ability_enabled",
+            "ability": "a_new_dawn:suit_pack_brace#ohred"
+        },
+        "a_new_dawn:suit_pack_brace_alphamask_ohblue": {
+            "type": "palladium:ability_enabled",
+            "ability": "a_new_dawn:suit_pack_brace#ohblue"
+        },
+        "a_new_dawn:suit_pack_brace_alphamask_ohgreen": {
+            "type": "palladium:ability_enabled",
+            "ability": "a_new_dawn:suit_pack_brace#ohgreen"
+        },
+        "a_new_dawn:suit_pack_brace_alphamask_ohyellow": {
+            "type": "palladium:ability_enabled",
+            "ability": "a_new_dawn:suit_pack_brace#ohyellow"
+        },
+        "a_new_dawn:suit_pack_brace_alphamask_ohpink": {
+            "type": "palladium:ability_enabled",
+            "ability": "a_new_dawn:suit_pack_brace#ohpink"
+        }
+    },
+    "screen_layout": "a_new_dawn:power/suit_pack_brace"
+}

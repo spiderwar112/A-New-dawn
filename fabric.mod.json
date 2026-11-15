@@ -1,0 +1,11 @@
+{
+    "schemaVersion": 1,
+    "authors": [],
+    "environment": "*",
+    "name": "A new dawn",
+    "id": "a_new_dawn",
+    "version": "1",
+    "description": "A new dawn of superheroes",
+    "icon": "logo.png",
+    "license": "All rights reserved"
+}

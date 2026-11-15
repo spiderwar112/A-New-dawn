@@ -1,0 +1,134 @@
+{
+    "name": "Typhoon",
+    "icon": "minecraft:feather",
+    "abilities": {
+        "animation": {
+            "type": "palladium:dummy",
+            "properties": {
+                "animation_timer": 76,
+                "title": "Henshin"
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "key_bind": {
+                        "type": "palladium:ability_key"
+                    },
+                    "behaviour": "activation",
+                    "time": 76
+                },
+                "unlocking": {
+                    "type": "palladium:not",
+                    "conditions": [
+                        {
+                            "type": "palladium:has_power",
+                            "powers": "a_new_dawn:ichigou"
+                        }
+                    ]
+                }
+            }
+        },
+        "transform": {
+            "type": "palladium:dummy",
+            "properties": {
+                "animation_timer": 12,
+                "hidden_in_gui": true
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_ticks",
+                    "ability": "a_new_dawn:typhoon#animation",
+                    "min": 54,
+                    "max": 66
+                },
+                "unlocking": {
+                    "type": "palladium:not",
+                    "conditions": [
+                        {
+                            "type": "palladium:has_power",
+                            "powers": "a_new_dawn:ichigou"
+                        }
+                    ]
+                }
+            }
+        },
+        "Typhoon_power": {
+            "type": "palladium:action",
+            "action": {
+                "type": "palladium:set_superpower",
+                "power": "a_new_dawn:ichigou"
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_ticks",
+                    "ability": "a_new_dawn:typhoon#transform",
+                    "min": 11,
+                    "max": 12
+                }
+            },
+            "properties": {
+                "hidden_in_gui": true
+            }
+        },
+        "typhoon_hide": {
+            "type": "palladium:hide_model_part",
+            "hidden_model_parts": [
+                "head.hat",
+                "body.jacket",
+                "right_arm.right_sleeve",
+                "left_arm.left_sleeve",
+                "right_leg.right_pants",
+                "left_leg.left_pants"
+            ],
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_ticks",
+                    "ability": "a_new_dawn:typhoon#transform",
+                    "min": 1,
+                    "max": 11
+                }
+            },
+            "affects_first_person": true,
+            "properties": {
+                "hidden_in_gui": true
+            }
+        },
+        "nocrouch": {
+            "type": "palladium:prevent_crouching",
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_enabled",
+                    "ability": "a_new_dawn:typhoon#animation"
+                }
+            },
+            "properties": {
+                "hidden_in_gui": true
+            }
+        },
+        "untransform": {
+            "type": "palladium:action",
+            "properties": {
+                "list_index": 4
+            },
+            "action": {
+                "type": "palladium:run_command",
+                "command": "palladium superpower remove a_new_dawn:ichigou"
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "behaviour": "activation"
+                },
+                "unlocking": [
+                    {
+                        "type": "palladium:crouching"
+                    },
+                    {
+                        "type": "palladium:has_power",
+                        "powers": "a_new_dawn:ichigou"
+                    }
+                ]
+            }
+        }
+    }
+}

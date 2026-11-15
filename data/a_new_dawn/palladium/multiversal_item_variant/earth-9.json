@@ -1,0 +1,25 @@
+{
+    "universe": "a_new_dawn:earth-9",
+    "categories": {
+        "a_new_dawn:suit_pack_brace": {
+            "components" : {
+                "minecraft:custom_name": {
+                    "translate": "item.a_new_dawn.zeonizer_left"
+                },
+                "palladium:powers" :{
+                    "curios:bracelet": "a_new_dawn:zeonizer_left"
+            }
+            }
+        },
+        "a_new_dawn:energy_brace": {
+            "components" : {
+                "minecraft:custom_name": {
+                    "translate": "item.a_new_dawn.zeonizer_right"
+                },
+                "palladium:powers" : {
+                    "curios:bracelet": "a_new_dawn:zeonizer_right"
+                }
+            }
+        }
+    }
+}

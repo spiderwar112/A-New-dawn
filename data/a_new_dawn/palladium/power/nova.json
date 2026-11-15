@@ -1,0 +1,131 @@
+{
+    "name": "Nova",
+    "icon": "minecraft:feather",
+    "abilities": {
+        "levitation": {
+            "type": "palladium:flight",
+            "flight_type": "palladium:propelled",
+            "speed_multiplier": 4,
+            "properties": {
+                "title": "Flight",
+                "list_index": 0
+            }
+        },
+        "glow": {
+            "type": "palladium:entity_glow",
+            "color": "#00D0FF",
+            "conditions": {
+                "type": "palladium:flying"
+            }
+        },
+        "aim": {
+            "type": "palladium:aim",
+            "arm": "main_arm",
+            "properties": {
+                "animation_timer": {
+                    "max": 2,
+                    "easing": "in_out_bounce"
+                },
+                "list_index": 0
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "behaviour": "toggle"
+                }
+            }
+        },
+        "nova_blast": {
+            "type": "palladium:blast",
+            "beam_renderer": "test:hands_laser",
+            "damage": 5,
+            "length": 2,
+            "max_distance": 25,
+            "properties": {
+                "list_index": 2,
+                "title": "Blast"
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "key_bind": {
+                        "type": "palladium:mouse_click",
+                        "click_type": "right_click",
+                        "cancel_interaction": true
+                    },
+                    "behaviour": "activation",
+                    "cooldown": 10
+                },
+                "unlocking": {
+                    "type": "palladium:conditional",
+                    "conditions": {
+                        "type": "palladium:ability_enabled",
+                        "ability": "a_new_dawn:nova#aim"
+                    }
+                }
+            }
+        },
+        "beam": {
+            "type": "palladium:beam",
+            "beam_renderer": "test:hands_laser",
+            "max_distance": 25,
+            "damage": 8,
+            "cause_fire": true,
+            "smelt_blocks": true,
+            "properties": {
+                "title": "Nova Beam",
+                "list_index": 1,
+                "animation_timer": 10
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "behaviour": "held"
+                },
+                "unlocking": {
+                    "type": "palladium:conditional",
+                    "conditions": {
+                        "type": "palladium:ability_enabled",
+                        "ability": "a_new_dawn:nova#aim"
+                    }
+                }
+            }
+        },
+        "overlay": {
+            "type": "palladium:dummy",
+            "properties": {
+                "title": "Nova Armor",
+                "list_index": 4
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "key_bind": {
+                        "type": "palladium:ability_key"
+                    },
+                    "behaviour": "toggle"
+                }
+            }
+        },
+        "hide": {
+            "type": "palladium:hide_model_part",
+            "hidden_model_parts": [
+                "body.jacket",
+                "right_arm.right_sleeve",
+                "left_arm.left_sleeve",
+                "right_leg.right_pants",
+                "left_leg.left_pants"
+            ],
+            "affects_first_person": true,
+            "state": {
+                "unlocking": {
+                    "type": "palladium:conditional",
+                    "conditions": {
+                        "type": "palladium:ability_enabled",
+                        "ability": "a_new_dawn:nova#armor "
+                    }
+                }
+            }
+        }
+    }
+}

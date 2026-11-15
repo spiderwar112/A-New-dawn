@@ -1,0 +1,24 @@
+{
+    "render_layers": {
+        "a_new_dawn:mobirates_alphamask_ohred": {
+            "type": "palladium:ability_enabled",
+            "ability": "a_new_dawn:mobirates_test#ohred"
+        },
+        "a_new_dawn:mobirates_alphamask_timered": {
+            "type": "palladium:ability_enabled",
+            "ability": "a_new_dawn:mobirates_test#time_red"
+        },
+        "a_new_dawn:mobirates_alphamask_red_1": {
+            "type": "palladium:ability_enabled",
+            "ability": "a_new_dawn:mobirates_test#red_1"
+        },
+        "a_new_dawn:mobirates_alphamask_ninjablue": {
+            "type": "palladium:ability_enabled",
+            "ability": "a_new_dawn:mobirates_test#ninjablue"
+        },
+        "a_new_dawn:transition": {
+            "type": "palladium:ability_enabled",
+            "ability": "a_new_dawn:mobirates_test#transition"
+        }
+    }
+}

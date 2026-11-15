@@ -1,0 +1,20 @@
+{
+    "type": "minecraft:item",
+    "properties": {
+        "components": {
+            "minecraft:rarity": "epic",
+            "minecraft:max_stack_size": 1,
+            "palladium:multiversal_category": "a_new_dawn:suit_pack_brace",
+            "palladium:multiversal_variant": "a_new_dawn:earth-6",
+            "palladium:render_layers": {
+                "curios:bracelet": "a_new_dawn:suit_pack_brace"
+            },
+            "palladium:powers": {
+                "curios:bracelet": "a_new_dawn:suit_pack_brace"
+            }
+        },
+        "tab": {
+            "tab": "minecraft:combat"
+        }
+    }
+}
