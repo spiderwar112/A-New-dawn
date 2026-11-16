@@ -1,6 +1,6 @@
 {
     "name": "Cyclone",
-    "parent": "a_new_dawn:w",
+    "depends_on": "a_new_dawn:w",
     "icon": "minecraft:feather",
     "abilities": {
         "cyclone": {

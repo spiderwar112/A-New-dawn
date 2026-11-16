@@ -1,10 +1,10 @@
 {
-  "name": "W",
-"icon": "minecraft:feather",
-"abilities": {
-  "name": {
-  "type": "palladium:name_change",
-  "name": "W"
-}
-}
+    "name": "W",
+    "icon": "minecraft:feather",
+    "abilities": {
+        "name": {
+            "type": "palladium:name_change",
+            "name": "W"
+        }
+    }
 }

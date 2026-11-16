@@ -49,6 +49,10 @@
   "palladium.universe.a_new_dawn.earth-6": "Earth-6",
   "palladium.universe.a_new_dawn.earth-9": "Earth-9",
   "item.a_new_dawn.red_zeo_crystal_shard": "Red Zeo Crystal Shard",
+  "item.a_new_dawn.pink_zeo_crystal_shard": "Pink Zeo Crystal Shard",
+  "item.a_new_dawn.yellow_zeo_crystal_shard": "Yellow Zeo Crystal Shard",
+  "item.a_new_dawn.green_zeo_crystal_shard": "Green Zeo Crystal Shard",
+  "item.a_new_dawn.blue_zeo_crystal_shard": "Blue Zeo Crystal Shard",
   "item.a_new_dawn.trigger_gun": "Triggermagnum"
 
 }

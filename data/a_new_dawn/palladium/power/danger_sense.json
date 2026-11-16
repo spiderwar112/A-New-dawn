@@ -31,6 +31,10 @@
                     "ability": "a_new_dawn:danger_sense#Danger Sense"
                 }
             }
+        },
+        "warning": {
+            "type": "argon:dragon_rays",
+            "color": "#0000FF"
         }
     }
 }

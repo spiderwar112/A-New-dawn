@@ -91,6 +91,10 @@
   },
   "ccommand": {
   "type": "palladium:action",
+            "first_tick_action": {
+                "type": "palladium:remove_superpower",
+                "powers": "a_new_dawn:heat"
+            },
   "action": {
     "type": "palladium:run_command",
     "command": [
@@ -98,6 +102,10 @@
                 "curios replace belt 0 @s with a_new_dawn:doubledriver_cyclonemetal"
              ]
   },
+            "last_tick_action": {
+                "type": "palladium:add_superpower",
+                "power": "a_new_dawn:cyclone"
+            },
  "state": {
         "enabling": {
   "type": "palladium:ability_enabled",
@@ -130,6 +138,10 @@
   },
   "jcommand": {
   "type": "palladium:action",
+            "first_tick_action": {
+                "type": "palladium:remove_superpower",
+                "powers": "a_new_dawn:metal"
+            },
   "action": {
     "type": "palladium:run_command",
     "command": [
@@ -137,6 +149,10 @@
                 "curios replace belt 0 @s with a_new_dawn:doubledriver_heatjoker"
              ]
   },
+            "last_tick_action": {
+                "type": "palladium:add_superpower",
+                "power": "a_new_dawn:joker_half"
+            },
  "state": {
         "enabling": {
   "type": "palladium:ability_enabled",

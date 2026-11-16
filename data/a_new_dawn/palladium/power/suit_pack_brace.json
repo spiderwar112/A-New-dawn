@@ -47,7 +47,7 @@
         "Oh red": {
             "type": "palladium:action",
             "first_tick_action": {
-                "type": "palladium:add_superpower",
+                "type": "palladium:set_superpower",
                 "power": "a_new_dawn:oh_red"
             },
             "action": {
@@ -89,7 +89,7 @@
         "Oh blue": {
             "type": "palladium:action",
             "first_tick_action": {
-                "type": "palladium:add_superpower",
+                "type": "palladium:set_superpower",
                 "power": "a_new_dawn:oh_blue"
             },
             "action": {
@@ -131,7 +131,7 @@
         "Oh pink": {
             "type": "palladium:action",
             "first_tick_action": {
-                "type": "palladium:add_superpower",
+                "type": "palladium:set_superpower",
                 "power": "a_new_dawn:oh_pink"
             },
             "action": {
@@ -173,7 +173,7 @@
         "Oh green": {
             "type": "palladium:action",
             "first_tick_action": {
-                "type": "palladium:add_superpower",
+                "type": "palladium:set_superpower",
                 "power": "a_new_dawn:oh_green"
             },
             "action": {
@@ -215,7 +215,7 @@
         "Oh yellow": {
             "type": "palladium:action",
             "first_tick_action": {
-                "type": "palladium:add_superpower",
+                "type": "palladium:set_superpower",
                 "power": "a_new_dawn:oh_yellow"
             },
             "action": {
