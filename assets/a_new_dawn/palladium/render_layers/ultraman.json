@@ -1,0 +1,16 @@
+{
+    "type": "palladium:render_layer",
+    "texture": "a_new_dawn:textures/entity/ultras/ultraman.png",
+    "model_layer": {
+        "wide": "minecraft:player",
+        "slim": "minecraft:player_slim"
+    },
+    "hidden_model_parts": [
+        "head.hat",
+        "body.jacket",
+        "right_arm.right_sleeve",
+        "left_arm.left_sleeve",
+        "right_leg.right_pants",
+        "left_leg.left_pants"
+    ]
+}

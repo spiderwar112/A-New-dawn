@@ -1,0 +1,27 @@
+{
+    "model_layer": "a_new_dawn:red_blocker",
+    "texture": "a_new_dawn:textures/entity/ohranger_robo/red_blocker.png",
+
+    "bone_mapping": {
+        "head": "head",
+        "body": "body",
+        "right_arm": "rightArm",
+        "left_arm": "leftArm",
+        "right_leg": "rightLeg",
+        "left_leg": "leftLeg"
+    },
+    "item_bones": {
+        "right_arm": "rightItem",
+        "left_arm": "leftItem",
+        "head": "head"
+    },
+
+    "first_person": {
+        "right_arm": {
+            "bone": "rightArm"
+        },
+        "left_arm": {
+            "bone": "leftArm"
+        }
+    }
+}

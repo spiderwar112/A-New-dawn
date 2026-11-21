@@ -13,6 +13,28 @@
                 "title": "test",
                 "icon": "minecraft:iron_ingot"
             }
+        },
+        "time_manipulation": {
+            "type": "argon:time_control",
+            "speed": 0,
+            "range": 16,
+            "affect_entities": true,
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "behaviour": "toggle"
+                }
+            }
+        },
+        "plus": {
+            "type": "argon:damage_reaction",
+            "reactions": []
+        },
+        "drown": {
+            "type": "argon:drown"
+        },
+        "nearby": {
+            "type": "palladium:dual_wielding"
         }
     }
 }

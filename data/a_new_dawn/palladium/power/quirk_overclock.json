@@ -1,0 +1,53 @@
+{
+    "name": "Overclock",
+    "persistent_data": true,
+    "icon": "minecraft:crafting_table",
+    "gui_display_type": "tree",
+    "abilities": {
+        "speed_up": {
+            "type": "palladium:attribute_modifier",
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "behaviour": "toggle"
+                }
+            },
+            "modifiers": {
+                "attribute": "minecraft:movement_speed",
+                "amount": 3,
+                "operation": "add_multiplied_base"
+            }
+        },
+        "brain": {
+            "type": "argon:time_control",
+            "speed": 0.25,
+            "range": 32,
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_enabled",
+                    "ability": "a_new_dawn:quirk_overclock#speed_up"
+                }
+            }
+        },
+        "breath": {
+            "type": "palladium:breath",
+            "max_air_percentage": 150,
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_enabled",
+                    "ability": "a_new_dawn:quirk_overclock#speed_up"
+                }
+            }
+        },
+        "oxygen": {
+            "type": "argon:drown",
+            "bubbles": false,
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_enabled",
+                    "ability": "a_new_dawn:quirk_overclock#speed_up"
+                }
+            }
+        }
+    }
+}

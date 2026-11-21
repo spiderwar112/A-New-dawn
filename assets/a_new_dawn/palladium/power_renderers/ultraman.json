@@ -1,0 +1,16 @@
+{ 
+    "animation_controller": {
+        "special": "a_new_dawn:ultraman_henshin"
+    },
+    "screen_layout": "a_new_dawn:power/ultraman",
+    "render_layers": {
+        "a_new_dawn:ultraman": {
+            "type": "palladium:ability_enabled",
+            "ability": "a_new_dawn:ultraman#suit"
+        },
+        "a_new_dawn:ultraman_fin": {
+            "type": "palladium:ability_enabled",
+            "ability": "a_new_dawn:ultraman#suit"
+        }
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "duration": 20,
+    "min_size": 0.0625,
+    "max_size": 25,
+    "easing": "in_cubic",
+    "attributes": {
+        "minecraft:fall_damage_multiplier": 4,
+        "minecraft:movement_speed": 1,
+        "minecraft:jump_strength": 1,
+        "minecraft:entity_interaction_range": {
+            "scaling": 0.25,
+            "operation": "add_multiplied_base"
+        }
+    }
+}

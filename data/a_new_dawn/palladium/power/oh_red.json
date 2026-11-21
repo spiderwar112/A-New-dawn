@@ -111,6 +111,145 @@
                     }
                 ]
             }
+        },
+        "summon": {
+            "type": "palladium:dummy",
+            "state": {
+                "enabling": {
+                    "type": "argon:chat_activation",
+                    "phrases": [
+                        "Red blocker launch!"
+                    ],
+                    "duration": 40
+                },
+                "unlocking": {
+                    "type": "palladium:not",
+                    "conditions": [
+                        {
+                            "type": "palladium:has_tag",
+                            "tag": "red_blocker"
+                        }
+                    ]
+                }
+            }
+        },
+        "rays": {
+            "type": "argon:dragon_rays",
+            "color": "#ff0000",
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_ticks",
+                    "ability": "a_new_dawn:oh_red#summon",
+                    "min": 25,
+                    "max": 35
+                }
+            }
+        },
+        "damage_imune": {
+            "type": "palladium:damage_immunity",
+            "damage_types": "minecraft:lightning_bolt"
+        },
+        "damage_imune_fire": {
+            "type": "palladium:damage_immunity",
+            "damage_types": "minecraft:on_fire",
+            "state": {
+                "unlocking": {
+                    "type": "palladium:has_tag",
+                    "tag": "red_blocker"
+                }
+            }
+        },
+        "damage_imune_infire": {
+            "type": "palladium:damage_immunity",
+            "damage_types": "minecraft:in_fire",
+            "state": {
+                "unlocking": {
+                    "type": "palladium:has_tag",
+                    "tag": "red_blocker"
+                }
+            }
+        },
+        "ligthning": {
+            "type": "palladium:command",
+            "commands": "summon lightning_bolt",
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_ticks",
+                    "ability": "a_new_dawn:oh_red#summon",
+                    "min": 37,
+                    "max": 38
+                }
+            }
+        },
+        "extinguish": {
+            "type": "palladium:action",
+            "action": {
+                "type": "palladium:extinguish"
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:has_tag",
+                    "tag": "red_blocker"
+                }
+            }
+        },
+        "red_blocker": {
+            "type": "palladium:transformation",
+            "transformation": "a_new_dawn:red_blocker",
+            "state": {
+                "enabling": {
+                    "type": "palladium:or",
+                    "conditions": [
+                        {
+                            "type": "palladium:ability_ticks",
+                            "ability": "a_new_dawn:oh_red#summon",
+                            "min": 38,
+                            "max": 39
+                        },
+                        {
+                            "type": "palladium:has_tag",
+                            "tag": "red_blocker"
+                        }
+                    ]
+                }
+            }
+        },
+        "size": {
+            "type": "palladium:size",
+            "size": 20,
+            "size_change_type": "a_new_dawn:zords",
+            "state": {
+                "unlocking": {
+                    "type": "palladium:has_tag",
+                    "tag": "red_blocker"
+                }
+            }
+        },
+        "unsummon": {
+            "type": "palladium:command",
+            "commands": "tag @s remove red_blocker",
+            "properties": {
+                "list_index": 4
+            },
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "behaviour": "activation"
+                },
+                "unlocking": {
+                    "type": "palladium:has_tag",
+                    "tag": "red_blocker"
+                }
+            }
+        },
+        "crouch": {
+            "type": "palladium:prevent_crouching",
+            "state": {
+                "unlocking": {
+                    "type": "palladium:has_tag",
+                    "tag": "red_blocker"
+                }
+            }
         }
     }
 }

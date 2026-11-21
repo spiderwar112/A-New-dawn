@@ -1,3 +1,5 @@
-{
+{"animation_controller": {
+        "special": "a_new_dawn:red_blocker_summon"
+    },
     "screen_layout": "a_new_dawn:power/oh_red"
 }

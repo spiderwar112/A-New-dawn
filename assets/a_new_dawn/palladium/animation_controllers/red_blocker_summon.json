@@ -1,0 +1,9 @@
+{
+    "type": "palladium:triggered",
+    "triggers": {
+        "a_new_dawn:red_blocker_summon": {
+            "type": "palladium:ability_enabled",
+            "ability": "a_new_dawn:oh_red#summon"
+        }
+    }
+}

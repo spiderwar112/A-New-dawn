@@ -1,0 +1,138 @@
+{
+    "name": "Ultraman",
+    "persistent_data": true,
+    "icon": "minecraft:stone_button",
+    "gui_display_type": "tree",
+    "abilities": {
+        "henshin": {
+            "type": "palladium:dummy",
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "behaviour": "activation",
+                    "time": 36
+                },
+                "unlocking": [
+                    {
+                        "type": "palladium:item_in_slot",
+                        "item": "a_new_dawn:beta_capsule",
+                        "slot": "mainhand"
+                    },
+                    {
+                        "type": "palladium:not",
+                        "conditions": [
+                            {
+                                "type": "palladium:has_tag",
+                                "tag": "ultraman"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        "tag": {
+            "type": "palladium:command",
+            "commands": [
+                "tag @s add ultraman"
+            ],
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_ticks",
+                    "ability": "a_new_dawn:ultraman#henshin",
+                    "min": 10,
+                    "max": 11
+                }
+            }
+        },
+        "rays": {
+            "type": "argon:dragon_rays",
+            "color": "#ff0000",
+            "state": {
+                "enabling": {
+                    "type": "palladium:ability_ticks",
+                    "ability": "a_new_dawn:ultraman#henshin",
+                    "min": 10,
+                    "max": 32
+                }
+            }
+        },
+        "size": {
+            "type": "palladium:size",
+            "size": 24,
+            "size_change_type": "a_new_dawn:ultras",
+            "state": {
+                "unlocking": {
+                    "type": "palladium:has_tag",
+                    "tag": "ultraman"
+                }
+            }
+        },
+        "untransform": {
+            "type": "palladium:command",
+            "commands": [
+                "tag @s remove ultraman"
+            ],
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "behaviour": "activation"
+                },
+                "unlocking": [
+                    {
+                        "type": "palladium:crouching"
+                    },
+                    {
+                        "type": "palladium:has_tag",
+                        "tag": "ultraman"
+                    }
+                ]
+            }
+        },
+        "suit": {
+            "type": "palladium:dummy",
+            "state": {
+                "enabling": {
+                    "type": "palladium:has_tag",
+                    "tag": "ultraman"
+                }
+            }
+        },
+        "lock": {
+            "type": "palladium:restrict_slots",
+            "slots": [
+                "chest",
+                "head",
+                "feet",
+                "legs",
+                "curios:bracelet",
+                "curios:belt"
+            ],
+            "state": {
+                "unlocking": {
+                    "type": "palladium:has_tag",
+                    "tag": "ultraman"
+                }
+            }
+        },
+        "flight": {
+            "type": "palladium:flight",
+            "speed_multiplier": 1,
+            "state": {
+                "unlocking": {
+                    "type": "palladium:has_tag",
+                    "tag": "ultraman"
+                }
+            }
+        },
+        "fall": {
+            "type": "palladium:damage_immunity",
+            "damage_types": "minecraft:fall",
+            "state": {
+                "unlocking": {
+                    "type": "palladium:has_tag",
+                    "tag": "ultraman"
+                }
+            }
+        }
+    }
+}

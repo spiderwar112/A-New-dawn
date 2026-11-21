@@ -1,0 +1,17 @@
+{
+    "transition": {
+        "in_duration": 1
+    },
+    "lock_movement": "transforming",
+    "invulnerable": "transforming",
+    "actions": {
+        "on_transform_end": {
+  "type": "palladium:run_command",
+  "command": "tag @s add red_blocker"
+},
+        "on_revert_end":{
+  "type": "palladium:run_command",
+  "command": "tag @s remove red_blocker"
+}
+    }
+}

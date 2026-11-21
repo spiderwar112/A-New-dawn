@@ -4,37 +4,43 @@
     "icon": "minecraft:arrow",
     "gui_display_type": "tree",
     "abilities": {
-        "info_ability": {
-            "type": "palladium:dummy",
-            "properties": {
-                "description": "This is an example set up power, ready for you to add stuff!",
-                "hidden_in_gui": false,
-                "hidden_in_bar": true,
-                "title": "Danger Sense",
-                "icon": "minecraft:arrow"
-            }
-        },
         "Danger Sense": {
             "type": "argon:danger_sense",
             "show_visual": true,
-            "hostile_range": 2,
-            "attacker_memory_time": 60,
+            "hostile_range": 15,
+            "attacker_memory_time": 1,
             "glow_color": "#FFFF00",
             "glow_thickness": 50
         },
         "Dodge": {
             "type": "argon:dodge",
-            "velocity_modifier": 1.5,
+            "velocity_modifier": 1,
             "state": {
                 "enabling": {
                     "type": "palladium:ability_enabled",
-                    "ability": "a_new_dawn:danger_sense#Danger Sense"
+                    "ability": "a_new_dawn:danger_sense#hit"
                 }
             }
         },
-        "warning": {
-            "type": "argon:dragon_rays",
-            "color": "#0000FF"
+        "hit": {
+            "type": "argon:damage_reaction",
+            "reactions": [
+                {
+                    "id": "hit",
+                    "kind": "melee",
+                    "damage_multiplier": 0
+                },
+                {
+                    "id": "hit",
+                    "kind": "projectile",
+                    "damage_multiplier": 0
+                }
+            ],
+            "state": {
+                "enabling": {
+                    "type": "argon:danger_sense_active"
+                }
+            }
         }
     }
 }
