@@ -5,7 +5,7 @@
     "render_layers": {
         "a_new_dawn:ichigou_alphamask": {
             "type": "palladium:ability_enabled",
-            "ability": "a_new_dawn:typhoon#transform"
+            "ability": "a_new_dawn:typhoon_ichigou#transform"
         }
     }
 }

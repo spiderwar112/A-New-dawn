@@ -1,0 +1,9 @@
+{
+    "type": "palladium:triggered",
+    "triggers": {
+        "a_new_dawn:nigou_henshin": {
+            "type": "palladium:ability_enabled",
+            "ability": "a_new_dawn:typhoon_nigou#animation"
+        }
+    }
+}

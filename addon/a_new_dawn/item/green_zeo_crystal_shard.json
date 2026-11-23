@@ -1,5 +1,6 @@
 {
-    "type": "minecraft:item",
+     "type": "palladium:upgrade_template",
+  "upgrade": "a_new_dawn:green_zeo_crystal",
     "properties": {
         "components": {
             "minecraft:rarity": "rare",

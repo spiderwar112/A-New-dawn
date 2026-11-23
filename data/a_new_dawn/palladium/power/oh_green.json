@@ -16,7 +16,7 @@
                     "conditions": [
                         {
                             "type": "palladium:has_tag",
-                            "tag": "ohgreen"
+                            "tag": "powerbrace"
                         },
                         {
                             "type": "palladium:has_tag",
@@ -49,7 +49,7 @@
             "type": "palladium:action",
             "first_tick_action": {
                 "type": "palladium:run_command",
-                "command": "curios replace bracelet 1 @s with a_new_dawn:energy_brace"
+                "command": "curios replace bracelet 1 @s with a_new_dawn:energy_brace[palladium:upgrades=[\"a_new_dawn:green_zeo_crystal\"]]"
             },
             "action": {
                 "type": "palladium:remove_superpower",
@@ -59,7 +59,10 @@
             },
             "last_tick_action": {
                 "type": "palladium:run_command",
-                "command": "curios replace bracelet 0 @s with a_new_dawn:suit_pack_brace"
+                "command": [
+                    "curios replace bracelet 0 @s with a_new_dawn:suit_pack_brace",
+                    "tag @s remove powerbrace"
+                ]
             },
             "state": {
                 "enabling": {
@@ -72,7 +75,7 @@
                     },
                     {
                         "type": "palladium:has_tag",
-                        "tag": "ohgreen"
+                        "tag": "powerbrace"
                     }
                 ]
             }

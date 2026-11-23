@@ -1,5 +1,6 @@
 {
-    "type": "minecraft:item",
+      "type": "palladium:upgrade_template",
+  "upgrade": "a_new_dawn:blue_zeo_crystal",
     "properties": {
         "components": {
             "minecraft:rarity": "rare",

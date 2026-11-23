@@ -1,0 +1,52 @@
+{
+  "name": "Nigou",
+  "icon": "minecraft:feather",
+  "abilities": {
+  "suit_up": {
+      "type": "palladium:skin_change",
+      "texture": "a_new_dawn:textures/entity/kr/nigou.png",
+      "model_type": "wide",
+      "properties": {
+        "title": "Nigou",
+        "list_index": 4
+      }
+    },
+    "restrict": {
+      "type": "palladium:restrict_slots",
+      "slots": [
+        "chest",
+        "head",
+        "legs",
+        "feet"
+      ],
+    "state":{
+      "unlocking": {
+          "type": "palladium:conditional",
+          "conditions": {
+            "type": "palladium:ability_enabled",
+            "ability": "a_new_dawn:nigou#suit_up"
+          }
+        }
+    }
+  },
+  "nobelt": {
+  "type": "palladium:action",
+      "properties": {
+        "list_index": 4
+      },
+  "action":  {
+  "type": "palladium:run_command",
+  "command": 
+    "palladium superpower remove a_new_dawn:nigou"
+},
+      "state": {
+  "unlocking":{ "type": "palladium:not",
+  "conditions": [{
+    "type": "palladium:item_in_slot",
+  "item": ["a_new_dawn:typhoon_belt_nigou"],
+  "slot": "curios:belt"
+  }]
+}
+}
+}
+}}

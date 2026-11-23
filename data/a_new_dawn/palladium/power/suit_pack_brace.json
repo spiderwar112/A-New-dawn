@@ -55,7 +55,7 @@
                 "command": [
                     "curios replace bracelet 0 @s with minecraft:air",
                     "curios replace bracelet 1 @s with minecraft:air",
-                    "tag @s add ohred"
+                    "tag @s add powerbrace"
                 ]
             },
             "state": {
@@ -97,7 +97,7 @@
                 "command": [
                     "curios replace bracelet 0 @s with minecraft:air",
                     "curios replace bracelet 1 @s with minecraft:air",
-                    "tag @s add ohblue"
+                    "tag @s add powerbrace"
                 ]
             },
             "state": {
@@ -139,7 +139,7 @@
                 "command": [
                     "curios replace bracelet 0 @s with minecraft:air",
                     "curios replace bracelet 1 @s with minecraft:air",
-                    "tag @s add ohpink"
+                    "tag @s add powerbrace"
                 ]
             },
             "state": {
@@ -181,7 +181,7 @@
                 "command": [
                     "curios replace bracelet 0 @s with minecraft:air",
                     "curios replace bracelet 1 @s with minecraft:air",
-                    "tag @s add ohgreen"
+                    "tag @s add powerbrace"
                 ]
             },
             "state": {
@@ -223,7 +223,7 @@
                 "command": [
                     "curios replace bracelet 0 @s with minecraft:air",
                     "curios replace bracelet 1 @s with minecraft:air",
-                    "tag @s add ohyellow"
+                    "tag @s add powerbrace"
                 ]
             },
             "state": {

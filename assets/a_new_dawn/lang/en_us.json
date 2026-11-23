@@ -41,7 +41,8 @@
     "item.a_new_dawn.ranger_key_open_megasilver": "Ranger Key (MegaSilver)",
     "item.a_new_dawn.ranger_key_open_ninjablue": "Ranger Key (NinjaBlue)",
     "item.a_new_dawn.tornado_belt": "Tornado Belt",
-    "item.a_new_dawn.typhoon_belt": "Typhoon Belt",
+    "item.a_new_dawn.typhoon_belt_ichigou": "Typhoon Belt (Ichigou)",
+    "item.a_new_dawn.typhoon_belt_nigou": "Typhoon Belt (Nigou)",
     "a_new_dawn:zeonizer_left": "Zeonizer Left",
     "a_new_dawn:zeonizer_right": "Zeonizer Right",
   "palladium.multiversal_item_variant.a_new_dawn.earth-6": "Earth-6 Variant",
@@ -54,5 +55,11 @@
   "item.a_new_dawn.green_zeo_crystal_shard": "Green Zeo Crystal Shard",
   "item.a_new_dawn.blue_zeo_crystal_shard": "Blue Zeo Crystal Shard",
   "item.a_new_dawn.trigger_gun": "Triggermagnum",
- "item.a_new_dawn.beta_capsule": "Beta Capsule"
+ "item.a_new_dawn.beta_capsule": "Beta Capsule",
+ "palladium.item_upgrade.a_new_dawn.red_zeo_crystal": "Red Zeo Crystal",
+ "palladium.item_upgrade.a_new_dawn.blue_zeo_crystal": "Blue Zeo Crystal",
+ "palladium.item_upgrade.a_new_dawn.green_zeo_crystal": "Green Zeo Crystal",
+ "palladium.item_upgrade.a_new_dawn.pink_zeo_crystal": "Pink Zeo Crystal",
+ "palladium.item_upgrade.a_new_dawn.yellow_zeo_crystal": "Yellow Zeo Crystal"
 }
+

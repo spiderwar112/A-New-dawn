@@ -3,7 +3,7 @@
     "triggers": {
         "a_new_dawn:ichigou_henshin": {
             "type": "palladium:ability_enabled",
-            "ability": "a_new_dawn:typhoon#animation"
+            "ability": "a_new_dawn:typhoon_ichigou#animation"
         }
     }
 }

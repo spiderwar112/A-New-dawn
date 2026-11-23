@@ -1,0 +1,9 @@
+{
+  "applicable_items": "a_new_dawn:energy_brace",
+  "incompatibilities": ["a_new_dawn:blue_zeo_crystal",
+    "a_new_dawn:green_zeo_crystal",
+    "a_new_dawn:red_zeo_crystal",
+    "a_new_dawn:yellow_zeo_crystal"
+    ],
+  "components": {}
+}

@@ -2,14 +2,179 @@
     "name": "energy brace",
     "icon": "minecraft:feather",
     "abilities": {
-        "energy_brace": {
-            "type": "palladium:dummy",
+        "zeo red crystal": {
+            "type": "palladium:command",
+            "commands": "tag @s add ohred",
             "state": {
-                "enabling": {
-                    "type": "palladium:item_in_slot",
-                    "item": "a_new_dawn:suit_pack_brace",
-                    "slot": "curios:bracelet"
-                }
+                "unlocking": [
+                    {
+                        "type": "palladium:item_upgrade",
+                        "upgrade": "a_new_dawn:red_zeo_crystal",
+                        "slot": "curios:bracelet"
+                    }
+                ]
+            }
+        },
+        "no red crystal": {
+            "type": "palladium:command",
+            "commands": "tag @s remove ohred",
+            "state": {
+                "unlocking": [
+                    {
+                        "type": "palladium:not",
+                        "conditions": [
+                            {
+                                "type": "palladium:item_upgrade",
+                                "upgrade": "a_new_dawn:red_zeo_crystal",
+                                "slot": "curios:bracelet"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "palladium:has_tag",
+                        "tag": "ohred"
+                    }
+                ]
+            }
+        },
+        "zeo blue crystal": {
+            "type": "palladium:command",
+            "commands": "tag @s add ohblue",
+            "state": {
+                "unlocking": [
+                    {
+                        "type": "palladium:item_upgrade",
+                        "upgrade": "a_new_dawn:blue_zeo_crystal",
+                        "slot": "curios:bracelet"
+                    }
+                ]
+            }
+        },
+        "no blue crystal": {
+            "type": "palladium:command",
+            "commands": "tag @s remove ohblue",
+            "state": {
+                "unlocking": [
+                    {
+                        "type": "palladium:not",
+                        "conditions": [
+                            {
+                                "type": "palladium:item_upgrade",
+                                "upgrade": "a_new_dawn:blue_zeo_crystal",
+                                "slot": "curios:bracelet"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "palladium:has_tag",
+                        "tag": "ohblue"
+                    }
+                ]
+            }
+        },
+        "zeo pink crystal": {
+            "type": "palladium:command",
+            "commands": "tag @s add ohpink",
+            "state": {
+                "unlocking": [
+                    {
+                        "type": "palladium:item_upgrade",
+                        "upgrade": "a_new_dawn:pink_zeo_crystal",
+                        "slot": "curios:bracelet"
+                    }
+                ]
+            }
+        },
+        "no pink crystal": {
+            "type": "palladium:command",
+            "commands": "tag @s remove ohpink",
+            "state": {
+                "unlocking": [
+                    {
+                        "type": "palladium:not",
+                        "conditions": [
+                            {
+                                "type": "palladium:item_upgrade",
+                                "upgrade": "a_new_dawn:pink_zeo_crystal",
+                                "slot": "curios:bracelet"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "palladium:has_tag",
+                        "tag": "ohpink"
+                    }
+                ]
+            }
+        },
+        "zeo green crystal": {
+            "type": "palladium:command",
+            "commands": "tag @s add ohgreen",
+            "state": {
+                "unlocking": [
+                    {
+                        "type": "palladium:item_upgrade",
+                        "upgrade": "a_new_dawn:green_zeo_crystal",
+                        "slot": "curios:bracelet"
+                    }
+                ]
+            }
+        },
+        "no green crystal": {
+            "type": "palladium:command",
+            "commands": "tag @s remove ohgreen",
+            "state": {
+                "unlocking": [
+                    {
+                        "type": "palladium:not",
+                        "conditions": [
+                            {
+                                "type": "palladium:item_upgrade",
+                                "upgrade": "a_new_dawn:green_zeo_crystal",
+                                "slot": "curios:bracelet"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "palladium:has_tag",
+                        "tag": "ohgreen"
+                    }
+                ]
+            }
+        },
+        "zeo yellow crystal": {
+            "type": "palladium:command",
+            "commands": "tag @s add ohyellow",
+            "state": {
+                "unlocking": [
+                    {
+                        "type": "palladium:item_upgrade",
+                        "upgrade": "a_new_dawn:yellow_zeo_crystal",
+                        "slot": "curios:bracelet"
+                    }
+                ]
+            }
+        },
+        "no yellow crystal": {
+            "type": "palladium:command",
+            "commands": "tag @s remove ohyellow",
+            "state": {
+                "unlocking": [
+                    {
+                        "type": "palladium:not",
+                        "conditions": [
+                            {
+                                "type": "palladium:item_upgrade",
+                                "upgrade": "a_new_dawn:yellow_zeo_crystal",
+                                "slot": "curios:bracelet"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "palladium:has_tag",
+                        "tag": "ohyellow"
+                    }
+                ]
             }
         }
     }

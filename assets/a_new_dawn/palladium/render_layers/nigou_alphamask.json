@@ -1,0 +1,20 @@
+{
+  "type": "palladium:compound",
+  "layers": [
+    {
+      "texture": {
+        "base": "a_new_dawn:textures/entity/kr/nigou.png",
+        "transformers": {
+          "type": "palladium:alpha_mask",
+          "mask": "a_new_dawn:textures/entity/alpha_masks/ichigou/transformation_#TIMER.png"
+        },
+        "variables": {
+          "TIMER": {
+            "type": "palladium:ability_animation_timer_value",
+            "ability": "a_new_dawn:typhoon_nigou#transform"
+          }
+        }
+      }
+    }
+  ]
+}

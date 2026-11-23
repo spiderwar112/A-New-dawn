@@ -1,5 +1,5 @@
 {
-    "name": "Typhoon",
+    "name": "Typhoon(Nigou)",
     "icon": "minecraft:feather",
     "abilities": {
         "animation": {
@@ -22,7 +22,7 @@
                     "conditions": [
                         {
                             "type": "palladium:has_power",
-                            "powers": "a_new_dawn:ichigou"
+                            "powers": "a_new_dawn:nigou"
                         }
                     ]
                 }
@@ -37,7 +37,7 @@
             "state": {
                 "enabling": {
                     "type": "palladium:ability_ticks",
-                    "ability": "a_new_dawn:typhoon#animation",
+                    "ability": "a_new_dawn:typhoon_nigou#animation",
                     "min": 54,
                     "max": 66
                 },
@@ -46,7 +46,7 @@
                     "conditions": [
                         {
                             "type": "palladium:has_power",
-                            "powers": "a_new_dawn:ichigou"
+                            "powers": "a_new_dawn:nigou"
                         }
                     ]
                 }
@@ -56,12 +56,12 @@
             "type": "palladium:action",
             "action": {
                 "type": "palladium:set_superpower",
-                "power": "a_new_dawn:ichigou"
+                "power": "a_new_dawn:nigou"
             },
             "state": {
                 "enabling": {
                     "type": "palladium:ability_ticks",
-                    "ability": "a_new_dawn:typhoon#transform",
+                    "ability": "a_new_dawn:typhoon_nigou#transform",
                     "min": 11,
                     "max": 12
                 }
@@ -83,7 +83,7 @@
             "state": {
                 "enabling": {
                     "type": "palladium:ability_ticks",
-                    "ability": "a_new_dawn:typhoon#transform",
+                    "ability": "a_new_dawn:typhoon_nigou#transform",
                     "min": 1,
                     "max": 11
                 }
@@ -98,7 +98,7 @@
             "state": {
                 "enabling": {
                     "type": "palladium:ability_enabled",
-                    "ability": "a_new_dawn:typhoon#animation"
+                    "ability": "a_new_dawn:typhoon_nigou#animation"
                 }
             },
             "properties": {
@@ -112,7 +112,7 @@
             },
             "action": {
                 "type": "palladium:run_command",
-                "command": "palladium superpower remove a_new_dawn:ichigou"
+                "command": "palladium superpower remove a_new_dawn:nigou"
             },
             "state": {
                 "enabling": {
@@ -125,7 +125,7 @@
                     },
                     {
                         "type": "palladium:has_power",
-                        "powers": "a_new_dawn:ichigou"
+                        "powers": "a_new_dawn:nigou"
                     }
                 ]
             }

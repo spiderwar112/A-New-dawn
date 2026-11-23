@@ -11,7 +11,7 @@
         "variables": {
           "TIMER": {
             "type": "palladium:ability_animation_timer_value",
-            "ability": "a_new_dawn:typhoon#transform"
+            "ability": "a_new_dawn:typhoon_ichigou#transform"
           }
         }
       }

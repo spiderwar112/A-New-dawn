@@ -1,0 +1,6 @@
+{
+  "type": "palladium:item_upgrade",
+  "template": "a_new_dawn:pink_zeo_crystal_shard",
+  "base": "a_new_dawn:energy_brace",
+  "upgrade": "a_new_dawn:pink_zeo_crystal"
+}

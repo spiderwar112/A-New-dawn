@@ -8,6 +8,9 @@
             "palladium:multiversal_variant": "a_new_dawn:earth-6",
             "palladium:render_layers": {
                 "curios:bracelet": "a_new_dawn:energy_brace"
+            },
+            "palladium:powers": {
+                "curios:bracelet": "a_new_dawn:energy_brace"
             }
         },
         "tab": {

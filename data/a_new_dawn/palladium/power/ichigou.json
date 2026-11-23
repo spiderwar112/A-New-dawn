@@ -43,7 +43,7 @@
   "unlocking":{ "type": "palladium:not",
   "conditions": [{
     "type": "palladium:item_in_slot",
-  "item": ["a_new_dawn:typhoon_belt"],
+  "item": ["a_new_dawn:typhoon_belt_ichigou"],
   "slot": "curios:belt"
   }]
 }
